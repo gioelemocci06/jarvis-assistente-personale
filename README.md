@@ -4,7 +4,7 @@ Un assistente vocale personale in italiano. Gira su un tuo computer Windows e si
 
 Risponde a voce, tiene agenda e timer, cerca sul web, legge i tuoi documenti e le email, comanda il PC. Usa servizi con piano gratuito e tiene i tuoi dati sul tuo computer.
 
-> Progetto amatoriale e indipendente, non affiliato né approvato da Marvel o Disney. Il nome è un omaggio.
+> Progetto amatoriale e indipendente, non affiliato né approvato da Marvel o Disney. Il nome è un omaggio. 
 
 ![Jarvis su tablet](docs/schermata-tablet.jpg)
 
